@@ -2,7 +2,7 @@
 
  A passionate full stack developer.
 
-Skills in Javascript | Typescript | PHP | C# | Python 
+Skills in Javascript | Typescript | PHP | C# | Python | MCP Server | RAG System
 
 <!---
 juligabani/juligabani is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
